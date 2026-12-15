@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="haich_chuluu_daavuu.css">
+</head>
+<body>
+
+    <main class="game">
+
+        <h1>Хайч, Чулуу, Даавуу</h1>
+        <p class="subtitle">Компьютерийн эсрэш</p>
+
+        <div class="score-board">
+            <div class="score player">
+                <span>Тоглогч</span>
+                <h2 id="user-score">0</h2>
+            </div>
+
+            <span>:</span>
+
+            <div class="score computer">
+                <span>Компьютер</span>
+                <h2 id="computer-score">0</h2>
+            </div>
+        </div>
+
+        <div class="game-area">
+
+            <div class="choice-box">
+                <p>Таны сонголт</p>
+                <h2 id="user-choice">?</h2>
+            </div>
+
+            <div class="choice-box">
+                <p>Компьютерийн сонголт</p>
+                <h2 id="computer-choice">?</h2>
+            </div>
+
+        </div>
+
+        <h2 id="result">Сонголтоо хий</h2>
+
+        <div class="choices">
+
+            <button class="choice" id="rock">
+                <span>✊</span>
+                чулуу
+            </button>
+
+            <button class="choice" id="paper">
+                <span>✋</span>
+                даавуу
+            </button>
+
+            <button class="choice" id="scissors">
+                <span>✌️</span>
+                хайч
+            </button>
+
+        </div>
+
+        <button id="reset">Шинээр эхлүүлэх</button>
+
+    </main>
+
+    <script src="haich_chuluu_daavuu.js"></script>
+</body>
+</html>

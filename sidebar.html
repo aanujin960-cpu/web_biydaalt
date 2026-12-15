@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Sidebar</title>
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+            <h2>My Website</h2>
+            <button class="close-btn" id="closeBtn">×</button>
+        </div>
+
+        <ul class="sidebar-links">
+            <li><a href="#">🏠 Home</a></li>
+            <li><a href="#">👤 About</a></li>
+            <li><a href="#">💼 Services</a></li>
+            <li><a href="#">📁 Projects</a></li>
+            <li><a href="#">📞 Contact</a></li>
+        </ul>
+
+    </aside>
+
+    <main class="content">
+        <h1>Welcome!</h1>
+        <p>Click the menu button to open the sidebar.</p>
+    </main>
+
+    <script src="sidebar.js"></script>
+</body>
+</html>

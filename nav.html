@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Project</title>
+    <link rel="stylesheet" href="nav.css">
+</head>
+<body>
+
+    <header id="home">
+
+        <nav id="nav">
+            <div class="nav-center">
+
+                <div class="nav-header">
+                    <h2 class="logo">TRAVEL.</h2>
+                    <button class="nav-toggle"
+                            aria-label="Toggle navigation"
+                            aria-expanded="false">
+                        ☰
+                    </button>
+                </div>
+
+                <div class="links-container">
+                    <ul class="links">
+                        <li>
+                            <a href="#home" class="scroll-link">Home</a>
+                        </li>
+                        <li>
+                            <a href="#about" class="scroll-link">About</a>
+                        </li>
+                        <li>
+                            <a href="#services" class="scroll-link">Services</a>
+                        </li>
+                        <li>
+                            <a href="#tours" class="scroll-link">Tours</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+
+        <div class="banner">
+            <div class="container">
+                <h1>Explore the World</h1>
+
+                <p>
+                    Discover new places, unforgettable
+                    experiences and beautiful destinations.
+                </p>
+
+                <a href="#tours" class="scroll-link btn">
+                    Explore Tours
+                </a>
+            </div>
+        </div>
+
+    </header>
+
+    <section id="about" class="section">
+        <h2>About <span>Us</span></h2>
+        <p>Discover the world with us.</p>
+    </section>
+
+    <section id="services" class="section">
+        <h2>Our <span>Services</span></h2>
+        <p>Travel planning and guided adventures.</p>
+    </section>
+
+    <section id="tours" class="section">
+        <h2>Featured <span>Tours</span></h2>
+        <p>Find your next adventure.</p>
+    </section>
+
+    <footer>
+        <p>
+            Copyright &copy; Travel Company
+            <span id="date"></span>.
+            All rights reserved.
+        </p>
+    </footer>
+
+    <a href="#home" class="scroll-link top-link"
+       aria-label="Back to top">
+        ↑
+    </a>
+
+    <script src="nav.js"></script>
+</body>
+</html>

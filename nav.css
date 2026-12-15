@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #163c40;
+    background: #f1f5f9;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Header */
+
+header {
+    min-height: 100vh;
+    background:
+        linear-gradient(
+            rgba(22, 60, 64, 0.6),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("hero.jpeg") center/cover no-repeat;
+}
+
+/* Navigation bar */
+
+nav {
+    position: relative;
+    width: 100%;
+    padding: 20px;
+    z-index: 100;
+}
+
+.nav-center {
+    max-width: 1170px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    letter-spacing: 3px;
+}
+
+.links {
+    display: flex;
+    gap: 30px;
+}
+
+.links a {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #4e9692;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+/* Fixed navbar */
+
+.fixed-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    animation: slideDown 0.3s ease;
+}
+
+.fixed-nav .logo,
+.fixed-nav .links a {
+    color: #163c40;
+}
+
+.fixed-nav .links a:hover {
+    color: #4e9692;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+/* Banner */
+
+.banner {
+    min-height: calc(100vh - 70px);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.container h1 {
+    font-size: 60px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.container p {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 2px solid white;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: #163c40;
+}
+
+/* Sections */
+
+.section {
+    min-height: 80vh;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.section span {
+    color: #4e9692;
+}
+
+.section p {
+    color: #64748b;
+}
+
+#about {
+    background: #f1f5f9;
+}
+
+#services {
+    background: white;
+}
+
+#tours {
+    background: #e6f1ef;
+}
+
+/* Footer */
+
+footer {
+    background: #163c40;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Back to top button */
+
+.top-link {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #4e9692;
+    color: white;
+    font-size: 25px;
+    border-radius: 8px;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 99;
+}
+
+.show-link {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        background: white;
+        padding: 15px 20px;
+    }
+
+    .nav-center {
+        display: block;
+    }
+
+    .nav-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        color: #163c40;
+    }
+
+    .nav-toggle {
+        display: block;
+        background: transparent;
+        border: none;
+        color: #163c40;
+        font-size: 26px;
+        cursor: pointer;
+    }
+
+    .links-container {
+        height: 0;
+        overflow: hidden;
+        transition: height 0.3s;
+    }
+
+    .links {
+        display: block;
+    }
+
+    .links a {
+        display: block;
+        color: #163c40;
+        padding: 12px 0;
+    }
+
+    .container h1 {
+        font-size: 35px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101322, #292e49);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    width: 90%;
+    max-width: 550px;
+    background: #171c2e;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #a5b4cf;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* Score board */
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 35px 0;
+}
+
+.score span {
+    color: #a5b4cf;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.score h2 {
+    font-size: 45px;
+    margin-top: 10px;
+}
+
+.player h2 {
+    color: #a5b4fc;
+}
+
+.computer h2 {
+    color: #fda4af;
+}
+
+/* Game area */
+
+.game-area {
+    display: flex;
+    gap: 15px;
+}
+
+.choice-box {
+    flex: 1;
+    background: #252c43;
+    padding: 25px 10px;
+    border-radius: 12px;
+}
+
+.choice-box p {
+    color: #a5b4cf;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.choice-box h2 {
+    font-size: 50px;
+}
+
+/* Result */
+
+#result {
+    font-size: 23px;
+    margin: 30px 0;
+}
+
+.win {
+    color: #86efac;
+}
+
+.lose {
+    color: #fda4af;
+}
+
+.draw {
+    color: #fcd34d;
+}
+
+/* Choice buttons */
+
+.choices {
+    display: flex;
+    gap: 12px;
+}
+
+.choice {
+    flex: 1;
+    background: #343d59;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 15px 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice span {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.choice:hover {
+    background: #454f72;
+    border-color: #a5b4fc;
+    transform: translateY(-5px);
+}
+
+.choice:active {
+    transform: scale(0.95);
+}
+
+/* Reset button */
+
+#reset {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    color: #a5b4cf;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reset:hover {
+    background: #343d59;
+    color: white;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 500px) {
+    .game {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .choice span {
+        font-size: 30px;
+    }
+
+    .score-board {
+        gap: 25px;
+    }
+}
